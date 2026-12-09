@@ -2,7 +2,7 @@
 ###
 # Hi, I'm Alisa!
 
-I'm an aspiring Data Analyst / Product Analyst with a background in Business Analytics and Supply Chain Management.
+I'm an aspiring BI / Product Analyst with a background in Business Analytics and Supply Chain Management.
 
 I graduated from HSE University with a Bachelor's degree in **Logistics and Business Analytics**. I'm interested in using data to understand business processes, identify growth opportunities and support data-driven decision-making.
 
