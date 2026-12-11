@@ -6,7 +6,8 @@
 
 ## Контекст
 Olist подключает небольшие магазины к крупным маркетплейсам Бразилии по одному договору. Товары продаются под витриной Olist Store, а продавец отправляет заказ через логистических партнёров Olist. После доставки покупатель получает опрос — отсюда таблица отзывов. Клиент Olist - продавец, доход - комиссия с продаж.
-<img width="7200" height="4100" alt="image" src="https://github.com/user-attachments/assets/fc180219-1abf-4a95-ac78-0bfc74fa2eb5" />
+<img width="7170" height="2673" alt="Order-to-Delivery — обработка заказа на маркетплейсе Olist_with_overlays-3" src="https://github.com/user-attachments/assets/75875168-3042-4cbe-b852-37bfa8efa984" />
+
 
 
 
